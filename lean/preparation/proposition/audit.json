@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "An alternating path with fourteen vertices would use seven vertices from each side.",
+      "clause": "model",
+      "conclusion": "The standard rhombic hull is formed from eight sign corners and six signed coordinate points in the target using the same polyhedron.",
+      "definitions": "The standard rhombic hull is formed from eight sign corners and six signed coordinate points.",
+      "dependencies": "The construction uses real affine maps, convex hulls and Euclidean distances on finite-dimensional spaces.",
+      "hypotheses": "The listed points have full affine span and are exposed by coordinate or sign functionals.",
+      "nonvacuity": "The eight corners and six axis points are distinct and have convex hull with interior.",
+      "quantifiers": "The statement fixes one exact symmetric fourteen-point coordinate model.",
+      "scope_and_credit": "The fixed Problem 77 entry and the original Demaine et al. paper supply the geometric scope and credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An alternating path with fourteen vertices would use seven vertices from each side.",
+      "clause": "graph",
+      "conclusion": "The exposed-edge graph of the fourteen-point hull has no spanning simple path in the target using the same polyhedron.",
+      "definitions": "The exposed-edge graph of the fourteen-point hull has no spanning simple path.",
+      "dependencies": "The construction uses real affine maps, convex hulls and Euclidean distances on finite-dimensional spaces.",
+      "hypotheses": "The listed points have full affine span and are exposed by coordinate or sign functionals.",
+      "nonvacuity": "The eight corners and six axis points are distinct and have convex hull with interior.",
+      "quantifiers": "The statement fixes one exact symmetric fourteen-point coordinate model.",
+      "scope_and_credit": "The fixed Problem 77 entry and the original Demaine et al. paper supply the geometric scope and credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An alternating path with fourteen vertices would use seven vertices from each side.",
+      "clause": "cut",
+      "conclusion": "The fixed fourteen-point hull has no unfolding along an edge zipper in the target using the same polyhedron.",
+      "definitions": "The fixed fourteen-point hull has no unfolding along an edge zipper.",
+      "dependencies": "The construction uses real affine maps, convex hulls and Euclidean distances on finite-dimensional spaces.",
+      "hypotheses": "The listed points have full affine span and are exposed by coordinate or sign functionals.",
+      "nonvacuity": "The eight corners and six axis points are distinct and have convex hull with interior.",
+      "quantifiers": "The statement fixes one exact symmetric fourteen-point coordinate model.",
+      "scope_and_credit": "The fixed Problem 77 entry and the original Demaine et al. paper supply the geometric scope and credit.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c27f92ac903dff1a34b56995d655be229b74cac99920a816a44b0a7de047ecd9",
+  "repository": "lean4human/L4H-20261216-045227-9E92-RhombicDodecahedronNoEdgeZipper",
+  "reviewer_operation": "site-review-JwZtX3PJjw9Q3ke0riGzkjMkyaxnsJHUeko3mDoPu9M",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The eight corner points are exposed by the corresponding sign functionals and the six axis points by the signed coordinate functionals. The hull is full-dimensional. Its rhombic facets have normals supported on two coordinates, so edges join corner vertices to axis vertices. An alternating spanning path is impossible with eight vertices on one side and six on the other. The general edge-path condition supplies the geometric obstruction for this model. The target preserves the listed source conclusion and its geometric assumptions.",
+  "source_digest": "402d36b0f21f40d5571e6e74efd8ea70cc93358250846c31f5420b4a7331d3bf",
+  "target_id": "proposition"
+}
