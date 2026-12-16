@@ -9,5 +9,37 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-045227-9E92-RhombicDodecahedronNoEdgeZipper",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "fba64beea8bdb056ed7b18d0942295282e9d98db0cabd9617777627344c8d567",
+      "source": {
+        "revision": "24cf4d9cdf1487e399e5c4925f714b240cc0ee62",
+        "path": "README.md",
+        "sha256": "402d36b0f21f40d5571e6e74efd8ea70cc93358250846c31f5420b4a7331d3bf",
+        "authors": [
+          "Erik D. Demaine",
+          "Martin L. Demaine",
+          "Anna Lubiw",
+          "Arlo Shallit",
+          "Jonah L. Shallit"
+        ],
+        "locator": "Problem 77, Partial and Related Results, rhombic dodecahedron",
+        "prior_credit": "In the extended CCCG 2010 paper, Erik D. Demaine, Martin L. Demaine, Anna Lubiw, Arlo Shallit and Jonah L. Shallit give this example in Section 2 and refer to Coxeter, Regular Polytopes, Dover, 1973. TOPP 77 names it after the obstruction attributed to Shephard."
+      },
+      "reading": {
+        "en": {
+          "statement": "The eight points $(\\pm1,\\pm1,\\pm1)$ and the six signed coordinate vectors $\\pm 2e_i$ are exactly the vertices of a three-dimensional rhombic dodecahedron. Its graph has no Hamiltonian path, so it has no zipper unfolding along edges.",
+          "title": "The rhombic dodecahedron has no edge zipper",
+          "value": "Eight pairwise nonadjacent corners require at least seven separators on a spanning path, but only six other vertices are available."
+        },
+        "zh": {
+          "statement": "取八个点 $(\\pm1,\\pm1,\\pm1)$ 和六个点 $\\pm 2e_i$，它们恰为一个三维菱形十二面体的全部顶点。其棱图无哈密顿路径，故它无法沿棱作拉链展开。",
+          "title": "菱形十二面体不能沿棱拉链展开",
+          "value": "八个角点两两不相邻，在一条遍历路径上至少需要七个顶点隔开它们，实际只有六个。"
+        }
+      }
+    }
+  }
 }
