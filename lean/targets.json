@@ -12,22 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "fba64beea8bdb056ed7b18d0942295282e9d98db0cabd9617777627344c8d567",
-      "source": {
-        "revision": "24cf4d9cdf1487e399e5c4925f714b240cc0ee62",
-        "path": "README.md",
-        "sha256": "402d36b0f21f40d5571e6e74efd8ea70cc93358250846c31f5420b4a7331d3bf",
-        "authors": [
-          "Erik D. Demaine",
-          "Martin L. Demaine",
-          "Anna Lubiw",
-          "Arlo Shallit",
-          "Jonah L. Shallit"
-        ],
-        "locator": "Problem 77, Partial and Related Results, rhombic dodecahedron",
-        "prior_credit": "In the extended CCCG 2010 paper, Erik D. Demaine, Martin L. Demaine, Anna Lubiw, Arlo Shallit and Jonah L. Shallit give this example in Section 2 and refer to Coxeter, Regular Polytopes, Dover, 1973. TOPP 77 names it after the obstruction attributed to Shephard."
-      },
       "reading": {
         "en": {
           "statement": "The eight points $(\\pm1,\\pm1,\\pm1)$ and the six signed coordinate vectors $\\pm 2e_i$ are exactly the vertices of a three-dimensional rhombic dodecahedron. Its graph has no Hamiltonian path, so it has no zipper unfolding along edges.",
@@ -39,7 +23,47 @@
           "title": "菱形十二面体不能沿棱拉链展开",
           "value": "八个角点两两不相邻，在一条遍历路径上至少需要七个顶点隔开它们，实际只有六个。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The planar boundary may touch itself or run along itself. No interior point can coincide with another point. The two endpoints of the cut are fixed by the boundary pairing.",
+        "correspondence": {
+          "conclusion": "The vertex set is full-dimensional and irredundant, has no spanning simple path in the edge graph and admits no edge zipper.",
+          "correspondence": "In a fixed orthant the inequalities bounding pairwise sums of absolute coordinates by two describe a hull with vertices at zero, the three axial points and the corner. This follows by intersecting triples of active planes. The resulting twelve supporting planes each cut out a rhombus. The axial points span affinely and the dot product with each listed vertex exposes it uniquely. If two corners alone maximized a linear functional, its maximum would be positive by the opposite axial pairs. Their sum has at most two nonzero coordinates of magnitude two. Its value is strictly less than twice the maximum by decomposition into at most two axial points, a contradiction. The eight corners thus need at least seven other vertices between them on a path. Only six are available. The edge obstruction now applies.",
+          "definitions": "Use the hull of the eight cube corners and six axial vertices as the rhombic dodecahedron. Edges are exposed pairs and a spanning path visits each vertex exactly once.",
+          "hypotheses": "The vertex set is fixed explicitly. No graph or geometric obstruction is assumed.",
+          "reviewer": "site-review-JwZtX3PJjw9Q3ke0riGzkjMkyaxnsJHUeko3mDoPu9M",
+          "scope": "One explicit realization. The shape name denotes this hull. There is no claim about unrestricted cuts.",
+          "source_statement": "The eight points $(\\pm1,\\pm1,\\pm1)$ and the six signed coordinate vectors $\\pm 2e_i$ are exactly the vertices of a three-dimensional rhombic dodecahedron. Its graph has no Hamiltonian path, so it has no zipper unfolding along edges."
+        },
+        "dependencies": "Convex hulls, affine maps, Euclidean distances, interiors and frontiers, supporting linear functionals and list chains.",
+        "domains": "The specified fourteen points of real three-space.",
+        "evidence": {
+          "audit_sha256": "fb06619678ac3380ddd7c2f7af1e1f8000ad17eb9f4e48fb7c2d046684c79fbe",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c27f92ac903dff1a34b56995d655be229b74cac99920a816a44b0a7de047ecd9"
+        },
+        "nonvacuity": "Signed coordinate and signed sum functionals expose all fourteen specified points individually.",
+        "preparer": "site-publication-24cf4d9cdf1487e399e5c4925f714b240cc0ee62",
+        "reviewer": "site-review-JwZtX3PJjw9Q3ke0riGzkjMkyaxnsJHUeko3mDoPu9M",
+        "source_sha256": "402d36b0f21f40d5571e6e74efd8ea70cc93358250846c31f5420b4a7331d3bf",
+        "target_digest": "fba64beea8bdb056ed7b18d0942295282e9d98db0cabd9617777627344c8d567"
+      },
+      "source": {
+        "authors": [
+          "Erik D. Demaine",
+          "Martin L. Demaine",
+          "Anna Lubiw",
+          "Arlo Shallit",
+          "Jonah L. Shallit"
+        ],
+        "locator": "Problem 77, Partial and Related Results, rhombic dodecahedron",
+        "path": "README.md",
+        "prior_credit": "In the extended CCCG 2010 paper, Erik D. Demaine, Martin L. Demaine, Anna Lubiw, Arlo Shallit and Jonah L. Shallit give this example in Section 2 and refer to Coxeter, Regular Polytopes, Dover, 1973. TOPP 77 names it after the obstruction attributed to Shephard.",
+        "revision": "24cf4d9cdf1487e399e5c4925f714b240cc0ee62",
+        "sha256": "402d36b0f21f40d5571e6e74efd8ea70cc93358250846c31f5420b4a7331d3bf"
+      },
+      "state": "ready",
+      "target_digest": "fba64beea8bdb056ed7b18d0942295282e9d98db0cabd9617777627344c8d567"
     }
   }
 }
